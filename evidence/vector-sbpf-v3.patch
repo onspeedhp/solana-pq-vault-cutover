@@ -1,0 +1,27 @@
+--- a/programs/vector/src/lib.rs
++++ b/programs/vector/src/lib.rs
+@@ -24,5 +24,24 @@
+ pinocchio::no_allocator!();
+ #[cfg(not(feature = "no-entrypoint"))]
+ pinocchio::nostd_panic_handler!();
++
++// brine-ed25519 0.7 imports the dynamic syscall symbol. Forward it through
++// Pinocchio's static syscall binding when targeting SBPFv3.
++#[cfg(all(target_os = "solana", target_feature = "static-syscalls"))]
++#[unsafe(no_mangle)]
++unsafe extern "C" fn sol_curve_multiscalar_mul(
++    curve_id: u64,
++    scalars: *const u8,
++    points: *const u8,
++    points_len: u64,
++    result: *mut u8,
++) -> u64 {
++    // SAFETY: Preserve the ABI and arguments supplied by brine-ed25519.
++    unsafe {
++        pinocchio::syscalls::sol_curve_multiscalar_mul(
++            curve_id, scalars, points, points_len, result,
++        )
++    }
++}
+
+ declare_id!("vectorcLBXJ2TuoKuUygkEi6FWqvBnbHDEDWoYamfjV");
