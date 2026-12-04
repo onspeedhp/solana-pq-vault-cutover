@@ -1,0 +1,15 @@
+SOLANA DEVNET / TX V1 / FALCON-512 -> XMSS
+Vault PDA  5dRiUymgZyS5xJ8ik39VYgQgGnx2fWZKDe5XJqYXndF7
+
+Action                    Result                   CU Tx bytes
+--------------------------------------------------------------
+Initialize vault          OK                   93,398    1,204
+Falcon spend              OK                  392,629      936
+Scheme cutover            OK                   36,968    1,257
+Pre-signed Falcon spend   STALE_EPOCH             138      936
+Fresh retired-key spend   INACTIVE_SCHEME         144      936
+XMSS spend                OK                   37,294    1,307
+
+Pre-signed spend passed simulation before cutover.
+The identical signed transaction was rejected after cutover.
+Cutover preserved the PDA and its 6,799,025 lamports.

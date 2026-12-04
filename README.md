@@ -22,7 +22,7 @@ npm ci --ignore-scripts
 npm run check:evidence -- https://api.devnet.solana.com evidence/devnet.json
 ```
 
-![Solana Devnet Falcon-512 to XMSS cutover](evidence/devnet-card.png)
+[Plain-text results](evidence/devnet.txt)
 
 ## What the runner verifies
 
