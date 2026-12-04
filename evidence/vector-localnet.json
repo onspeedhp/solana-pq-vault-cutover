@@ -1,0 +1,375 @@
+{
+  "validator": "Agave 4.3.0",
+  "vectorRevision": "4b31a5dab4fe52555e84c19fc89f53c31f3a1c5a",
+  "binarySha256": {
+    "vector": "614e4eec9437520a880246c4fb89e6a54a352f6d84201668be0d70532f629762",
+    "vectorVault": "5df9786612b1401e1f9af5fa3a173adb660755ee690a3bce96632645d3700e7a",
+    "directVault": "53cf0f60e1f99efd6aec33927bada3f6ce3a344a09285873423655cad12d4b21"
+  },
+  "direct": {
+    "network": "localnet",
+    "program": "6Frda86cVhuGcE8C5a7wqmncGVxfvBWv5MqYNPrCsBXp",
+    "vault": "9j2uRnaVruj3CmQaFCjYZghh8L9beP2pStAxmgkmRi8Q",
+    "recipient": "EnbfJYhCRYzwTc2CbDQT2LrgKWohCmddGtyN4L3HQi2r",
+    "transactionVersion": 1,
+    "schemes": {
+      "before": "Falcon-512",
+      "after": "Blueshift DKKW25 XMSS (height 8)"
+    },
+    "signatureBytes": {
+      "falcon": 666,
+      "xmss": 1037
+    },
+    "queuedBeforeCutover": {
+      "signature": "34xTbpmm8gMRyJZRpBVYUcCFdbuSuVQA2sY8KtrocvNL7UMBwpZ7SSwq5f9GipXxmc1TFjkFxGveFZi7hfmpwz3k",
+      "wireSha256": "491bddc5673aaea7b923c9afecd80b0a2663edea032227b87068f5fc367ec82f",
+      "valid": true,
+      "simulationSlot": 165,
+      "simulatedComputeUnits": 382165
+    },
+    "snapshots": {
+      "initial": {
+        "address": "9j2uRnaVruj3CmQaFCjYZghh8L9beP2pStAxmgkmRi8Q",
+        "owner": "6Frda86cVhuGcE8C5a7wqmncGVxfvBWv5MqYNPrCsBXp",
+        "lamports": 12565520,
+        "scheme": 1,
+        "epoch": 0,
+        "nonce": 0,
+        "nextLeaf": 0
+      },
+      "beforeCutover": {
+        "address": "9j2uRnaVruj3CmQaFCjYZghh8L9beP2pStAxmgkmRi8Q",
+        "owner": "6Frda86cVhuGcE8C5a7wqmncGVxfvBWv5MqYNPrCsBXp",
+        "lamports": 11565520,
+        "scheme": 1,
+        "epoch": 0,
+        "nonce": 1,
+        "nextLeaf": 0
+      },
+      "afterCutover": {
+        "address": "9j2uRnaVruj3CmQaFCjYZghh8L9beP2pStAxmgkmRi8Q",
+        "owner": "6Frda86cVhuGcE8C5a7wqmncGVxfvBWv5MqYNPrCsBXp",
+        "lamports": 11565520,
+        "scheme": 2,
+        "epoch": 1,
+        "nonce": 1,
+        "nextLeaf": 1
+      },
+      "afterRejections": {
+        "address": "9j2uRnaVruj3CmQaFCjYZghh8L9beP2pStAxmgkmRi8Q",
+        "owner": "6Frda86cVhuGcE8C5a7wqmncGVxfvBWv5MqYNPrCsBXp",
+        "lamports": 11565520,
+        "scheme": 2,
+        "epoch": 1,
+        "nonce": 1,
+        "nextLeaf": 1
+      },
+      "final": {
+        "address": "9j2uRnaVruj3CmQaFCjYZghh8L9beP2pStAxmgkmRi8Q",
+        "owner": "6Frda86cVhuGcE8C5a7wqmncGVxfvBWv5MqYNPrCsBXp",
+        "lamports": 10865520,
+        "scheme": 2,
+        "epoch": 1,
+        "nonce": 2,
+        "nextLeaf": 2
+      }
+    },
+    "receipts": {
+      "initialize": {
+        "signature": "67fLSEipUPvyzpjnpuoRrihi63pqNun7mtdYjC5NtCtwR7xPZuCJDkWLNh6DeR4Ea6DuQjVH8LHbPLhcMZV8ExUw",
+        "slot": 163,
+        "bytes": 1204,
+        "wireSha256": "8d9655749a45e91674bdf903391ca40811ed8830c739dd77e88d963ee80478dc",
+        "computeUnits": 91898,
+        "error": null
+      },
+      "falconSpend": {
+        "signature": "4dFPKDTSEngGELxr5tm13v7CapgoWRvT8P4dQXzYhrsuS2KvbNVJhYggMTE8jL4QP1qvSEwBB8zJHZmkQZJVNa6X",
+        "slot": 165,
+        "bytes": 936,
+        "wireSha256": "4c91fd484eb54d2bf1125498a497b2f06e7ccb079047d509f1fdd0c820bbaf72",
+        "computeUnits": 392524,
+        "error": null
+      },
+      "cutover": {
+        "signature": "4iyun2Dbs9zoR9H7AJ3ohSDNN5iDgJJVgjJUVfPwZgGcFYCbRoDwThSfKns2ebEyWCjpUJb8xwrcgnXK8wwEQx61",
+        "slot": 166,
+        "bytes": 1257,
+        "wireSha256": "b1566ef4e443dacdfb550416481ea1d370b16fd08fdd2c9035f53e5996acb246",
+        "computeUnits": 36972,
+        "error": null
+      },
+      "oldQueuedRejected": {
+        "signature": "34xTbpmm8gMRyJZRpBVYUcCFdbuSuVQA2sY8KtrocvNL7UMBwpZ7SSwq5f9GipXxmc1TFjkFxGveFZi7hfmpwz3k",
+        "slot": 168,
+        "bytes": 936,
+        "wireSha256": "491bddc5673aaea7b923c9afecd80b0a2663edea032227b87068f5fc367ec82f",
+        "computeUnits": 138,
+        "error": {
+          "InstructionError": [
+            0,
+            {
+              "Custom": 28928
+            }
+          ]
+        }
+      },
+      "retiredSignerRejected": {
+        "signature": "z5HHVBK1zJVhUCJTpzM2BX9qXZxXBBTuCg24BbYBU4ufh8t4LW96imHfJkk6Vmwhfr8ikgCiaybFaXFxERycMj3",
+        "slot": 169,
+        "bytes": 936,
+        "wireSha256": "2dc9f926cd739167d21d4fdce21cd13a0fbbb5ead4008940af202cace9a3ba07",
+        "computeUnits": 144,
+        "error": {
+          "InstructionError": [
+            0,
+            {
+              "Custom": 28929
+            }
+          ]
+        }
+      },
+      "xmssSpend": {
+        "signature": "3ypFhYoNR5v7eaNzZu1X5BgCGdTghVZMNLBG7cX7JNLwDubAB8zCvageJgLR41jWddBiHDtXfWdaTCznTBEG6MJB",
+        "slot": 171,
+        "bytes": 1307,
+        "wireSha256": "32f95a16753226b9c87cbb4cae30a450e114fb0fb64ff27ee08a1ea95a6410fe",
+        "computeUnits": 37296,
+        "error": null
+      }
+    },
+    "recipientBalance": 1700000
+  },
+  "vector": {
+    "network": "localnet",
+    "vaultProgram": "5hSiDWoAotr2L4dfh9S5iGohygKN7KQDyRUAa8VPwtQY",
+    "vectorProgram": "FK9mYZwMYnS9zmwD2ATMgbgcBrwmCQH5muU7gRNfLps5",
+    "vault": "SbXBdDv4X7iL3xgWCTZmqdyARvf5mxKffXgMsgy6rCk",
+    "recipient": "2afdwMv3BBEzaiN4TS7ipESkdbEsLfUA7kquZ6Sddk5o",
+    "transactionVersion": 1,
+    "authorities": {
+      "falcon": "E35ne3b1hG7dbE2ZB7qP34c9m8ezKNXV4Zr5Kd6kybYT",
+      "xmss": "GKJt2oCeoHF6XMEjZJeXGfNgrebig2yQmMDzGyD7gpw1"
+    },
+    "queuedBeforeCutover": {
+      "signature": "36LV1TBoZq3aQTdAfaEcPuJ1ZM3Ryrg1XSiAV64dUeqMYQFCDCeshQFs3j5gf8UhKy98VE2MMeT9E85cXsxVarQa",
+      "wireSha256": "106b9ec8f6287ac18dce8e235170fec0d97cbd760205fba272fabd8d67c5a426",
+      "valid": true,
+      "simulationSlot": 370,
+      "simulatedComputeUnits": 176242
+    },
+    "snapshots": {
+      "initial": {
+        "vault": "SbXBdDv4X7iL3xgWCTZmqdyARvf5mxKffXgMsgy6rCk",
+        "owner": "5hSiDWoAotr2L4dfh9S5iGohygKN7KQDyRUAa8VPwtQY",
+        "lamports": 6670400,
+        "epoch": 0,
+        "nonce": 0,
+        "falconNonce": "3c377bdb327d410f8f87dbeed1d23fcd651b78308014702e0b08798618fa7778",
+        "xmssNonce": "0859450002a38a401b9356eb4067aa158556208f3193b4802dab846f0ebaa8e7",
+        "xmssNextLeaf": 0
+      },
+      "beforeCutover": {
+        "vault": "SbXBdDv4X7iL3xgWCTZmqdyARvf5mxKffXgMsgy6rCk",
+        "owner": "5hSiDWoAotr2L4dfh9S5iGohygKN7KQDyRUAa8VPwtQY",
+        "lamports": 5670400,
+        "epoch": 0,
+        "nonce": 1,
+        "falconNonce": "51497c87a1b7dd83388fb540673faf5b4981ee7d323546b10dde73d4b4318387",
+        "xmssNonce": "0859450002a38a401b9356eb4067aa158556208f3193b4802dab846f0ebaa8e7",
+        "xmssNextLeaf": 0
+      },
+      "afterCutover": {
+        "vault": "SbXBdDv4X7iL3xgWCTZmqdyARvf5mxKffXgMsgy6rCk",
+        "owner": "5hSiDWoAotr2L4dfh9S5iGohygKN7KQDyRUAa8VPwtQY",
+        "lamports": 5670400,
+        "epoch": 1,
+        "nonce": 1,
+        "falconNonce": "51497c87a1b7dd83388fb540673faf5b4981ee7d323546b10dde73d4b4318387",
+        "xmssNonce": "bd998806d2cda4867ab08112704250c0b66e663cb640a02dd272f5ea4c47b51f",
+        "xmssNextLeaf": 1
+      },
+      "afterRejections": {
+        "vault": "SbXBdDv4X7iL3xgWCTZmqdyARvf5mxKffXgMsgy6rCk",
+        "owner": "5hSiDWoAotr2L4dfh9S5iGohygKN7KQDyRUAa8VPwtQY",
+        "lamports": 5670400,
+        "epoch": 1,
+        "nonce": 1,
+        "falconNonce": "51497c87a1b7dd83388fb540673faf5b4981ee7d323546b10dde73d4b4318387",
+        "xmssNonce": "bd998806d2cda4867ab08112704250c0b66e663cb640a02dd272f5ea4c47b51f",
+        "xmssNextLeaf": 1
+      },
+      "final": {
+        "vault": "SbXBdDv4X7iL3xgWCTZmqdyARvf5mxKffXgMsgy6rCk",
+        "owner": "5hSiDWoAotr2L4dfh9S5iGohygKN7KQDyRUAa8VPwtQY",
+        "lamports": 4970400,
+        "epoch": 1,
+        "nonce": 2,
+        "falconNonce": "51497c87a1b7dd83388fb540673faf5b4981ee7d323546b10dde73d4b4318387",
+        "xmssNonce": "21d62ae98f8259c2c3996dadccf714c82c747faf71147d40e1ce7516024b0998",
+        "xmssNextLeaf": 2
+      }
+    },
+    "receipts": {
+      "initializeFalcon": {
+        "signature": "2fu1quQetufGpsjSsZiYHow5TjnCiaMyLoYoGF2W6VvU65vr7Wkaq9Cw2PgZSPZ5BMaKybpsZyxzPMo7zK6yaBX5",
+        "slot": 365,
+        "bytes": 1148,
+        "wireSha256": "8e5cdf147cd3d08b5dd9b777d9e1b54c0dc369e16e8744a29d394ccf937f129f",
+        "computeUnits": 55629,
+        "error": null,
+        "logs": [
+          "Program FK9mYZwMYnS9zmwD2ATMgbgcBrwmCQH5muU7gRNfLps5 invoke [1]",
+          "Program 11111111111111111111111111111111 invoke [2]",
+          "Program 11111111111111111111111111111111 success",
+          "Program FK9mYZwMYnS9zmwD2ATMgbgcBrwmCQH5muU7gRNfLps5 consumed 55629 of 600000 compute units",
+          "Program FK9mYZwMYnS9zmwD2ATMgbgcBrwmCQH5muU7gRNfLps5 success"
+        ]
+      },
+      "initializeXmss": {
+        "signature": "4SEkbYUN5aVMBUotSnL9hmLri8cLGPgJWK4WMEM9umN4yJySgFWgSgDhkHDTXLkUTcRzQAyyYPHiSmMqsEqRnJuP",
+        "slot": 367,
+        "bytes": 292,
+        "wireSha256": "3c0e0e3c41bf82cca604f12b2c32d4f8cf5f2209c54a96187b5eda136cdc74ec",
+        "computeUnits": 6612,
+        "error": null,
+        "logs": [
+          "Program FK9mYZwMYnS9zmwD2ATMgbgcBrwmCQH5muU7gRNfLps5 invoke [1]",
+          "Program 11111111111111111111111111111111 invoke [2]",
+          "Program 11111111111111111111111111111111 success",
+          "Program FK9mYZwMYnS9zmwD2ATMgbgcBrwmCQH5muU7gRNfLps5 consumed 6612 of 600000 compute units",
+          "Program FK9mYZwMYnS9zmwD2ATMgbgcBrwmCQH5muU7gRNfLps5 success"
+        ]
+      },
+      "initializeVault": {
+        "signature": "2ubjeUEDcbt8q11n6vD3KKrvPR2z9uGSyz2ndsU5XBZRFAkh6YCJU2eXeVinSSZaT5DHYo6EiLjkMTecfX3nGsPX",
+        "slot": 368,
+        "bytes": 365,
+        "wireSha256": "e9d4610c4c8c9e08d07e1ff8bc307741fd93bbff97da7df8704f0113d94a3ba9",
+        "computeUnits": 5783,
+        "error": null,
+        "logs": [
+          "Program 5hSiDWoAotr2L4dfh9S5iGohygKN7KQDyRUAa8VPwtQY invoke [1]",
+          "Program 11111111111111111111111111111111 invoke [2]",
+          "Program 11111111111111111111111111111111 success",
+          "Program 11111111111111111111111111111111 invoke [2]",
+          "Program 11111111111111111111111111111111 success",
+          "Program 11111111111111111111111111111111 invoke [2]",
+          "Program 11111111111111111111111111111111 success",
+          "Program 5hSiDWoAotr2L4dfh9S5iGohygKN7KQDyRUAa8VPwtQY consumed 5783 of 600000 compute units",
+          "Program 5hSiDWoAotr2L4dfh9S5iGohygKN7KQDyRUAa8VPwtQY success"
+        ]
+      },
+      "falconSpend": {
+        "signature": "2RjeV3UxAUQWHAwqPxjXXekpmKqpgSbwW6XE5V5irjuqdjCVepfSADzQiZxuAtva2Zd9UmFMsvWfTHbTkMt5oR4i",
+        "slot": 369,
+        "bytes": 1057,
+        "wireSha256": "972ec1590c44b9f6df96e59422daf13cd92ef5dff6c2f0eeb58e132e13dcd6c0",
+        "computeUnits": 176264,
+        "error": null,
+        "logs": [
+          "Program FK9mYZwMYnS9zmwD2ATMgbgcBrwmCQH5muU7gRNfLps5 invoke [1]",
+          "Program FK9mYZwMYnS9zmwD2ATMgbgcBrwmCQH5muU7gRNfLps5 consumed 173975 of 600000 compute units",
+          "Program FK9mYZwMYnS9zmwD2ATMgbgcBrwmCQH5muU7gRNfLps5 success",
+          "Program FK9mYZwMYnS9zmwD2ATMgbgcBrwmCQH5muU7gRNfLps5 invoke [1]",
+          "Program 5hSiDWoAotr2L4dfh9S5iGohygKN7KQDyRUAa8VPwtQY invoke [2]",
+          "Program 5hSiDWoAotr2L4dfh9S5iGohygKN7KQDyRUAa8VPwtQY consumed 384 of 424156 compute units",
+          "Program 5hSiDWoAotr2L4dfh9S5iGohygKN7KQDyRUAa8VPwtQY success",
+          "Program FK9mYZwMYnS9zmwD2ATMgbgcBrwmCQH5muU7gRNfLps5 consumed 2289 of 426025 compute units",
+          "Program FK9mYZwMYnS9zmwD2ATMgbgcBrwmCQH5muU7gRNfLps5 success"
+        ]
+      },
+      "cutover": {
+        "signature": "4LjhVi7JRySZAwuKV4f4Z7m4PMaw1f77ZUjGHmR9G6Fcpuihz6oPWCWAv1Xm6uVHaLGPDPQacxZHzH1fuJYT5x2y",
+        "slot": 371,
+        "bytes": 1420,
+        "wireSha256": "c481b13564739feeb6737753d498a57845894378605d9b8fdbaa76762c02994a",
+        "computeUnits": 39450,
+        "error": null,
+        "logs": [
+          "Program FK9mYZwMYnS9zmwD2ATMgbgcBrwmCQH5muU7gRNfLps5 invoke [1]",
+          "Program FK9mYZwMYnS9zmwD2ATMgbgcBrwmCQH5muU7gRNfLps5 consumed 37512 of 600000 compute units",
+          "Program FK9mYZwMYnS9zmwD2ATMgbgcBrwmCQH5muU7gRNfLps5 success",
+          "Program FK9mYZwMYnS9zmwD2ATMgbgcBrwmCQH5muU7gRNfLps5 invoke [1]",
+          "Program 5hSiDWoAotr2L4dfh9S5iGohygKN7KQDyRUAa8VPwtQY invoke [2]",
+          "Program 5hSiDWoAotr2L4dfh9S5iGohygKN7KQDyRUAa8VPwtQY consumed 132 of 560718 compute units",
+          "Program 5hSiDWoAotr2L4dfh9S5iGohygKN7KQDyRUAa8VPwtQY success",
+          "Program FK9mYZwMYnS9zmwD2ATMgbgcBrwmCQH5muU7gRNfLps5 consumed 1938 of 562488 compute units",
+          "Program FK9mYZwMYnS9zmwD2ATMgbgcBrwmCQH5muU7gRNfLps5 success"
+        ]
+      },
+      "oldQueuedRejected": {
+        "signature": "36LV1TBoZq3aQTdAfaEcPuJ1ZM3Ryrg1XSiAV64dUeqMYQFCDCeshQFs3j5gf8UhKy98VE2MMeT9E85cXsxVarQa",
+        "slot": 372,
+        "bytes": 1057,
+        "wireSha256": "106b9ec8f6287ac18dce8e235170fec0d97cbd760205fba272fabd8d67c5a426",
+        "computeUnits": 175944,
+        "error": {
+          "InstructionError": [
+            1,
+            {
+              "Custom": 28928
+            }
+          ]
+        },
+        "logs": [
+          "Program FK9mYZwMYnS9zmwD2ATMgbgcBrwmCQH5muU7gRNfLps5 invoke [1]",
+          "Program FK9mYZwMYnS9zmwD2ATMgbgcBrwmCQH5muU7gRNfLps5 consumed 173953 of 600000 compute units",
+          "Program FK9mYZwMYnS9zmwD2ATMgbgcBrwmCQH5muU7gRNfLps5 success",
+          "Program FK9mYZwMYnS9zmwD2ATMgbgcBrwmCQH5muU7gRNfLps5 invoke [1]",
+          "Program 5hSiDWoAotr2L4dfh9S5iGohygKN7KQDyRUAa8VPwtQY invoke [2]",
+          "Program 5hSiDWoAotr2L4dfh9S5iGohygKN7KQDyRUAa8VPwtQY consumed 122 of 424178 compute units",
+          "Program 5hSiDWoAotr2L4dfh9S5iGohygKN7KQDyRUAa8VPwtQY failed: custom program error: 0x7100",
+          "Program FK9mYZwMYnS9zmwD2ATMgbgcBrwmCQH5muU7gRNfLps5 consumed 1991 of 426047 compute units",
+          "Program FK9mYZwMYnS9zmwD2ATMgbgcBrwmCQH5muU7gRNfLps5 failed: custom program error: 0x7100"
+        ]
+      },
+      "retiredSignerRejected": {
+        "signature": "dotwEcTxaMbSqXZAReVUU92PNXEaHk55sYnEZv8ENs632PSD5wkqy7id9vMPF8EwkJgWFCcoHehbZN7CTSKBxXh",
+        "slot": 374,
+        "bytes": 1057,
+        "wireSha256": "3201048e497a938f86eaa2256c26aa6c410fe1844e2770b50365c9c818f985ed",
+        "computeUnits": 165971,
+        "error": {
+          "InstructionError": [
+            1,
+            {
+              "Custom": 28929
+            }
+          ]
+        },
+        "logs": [
+          "Program FK9mYZwMYnS9zmwD2ATMgbgcBrwmCQH5muU7gRNfLps5 invoke [1]",
+          "Program FK9mYZwMYnS9zmwD2ATMgbgcBrwmCQH5muU7gRNfLps5 consumed 163946 of 600000 compute units",
+          "Program FK9mYZwMYnS9zmwD2ATMgbgcBrwmCQH5muU7gRNfLps5 success",
+          "Program FK9mYZwMYnS9zmwD2ATMgbgcBrwmCQH5muU7gRNfLps5 invoke [1]",
+          "Program 5hSiDWoAotr2L4dfh9S5iGohygKN7KQDyRUAa8VPwtQY invoke [2]",
+          "Program 5hSiDWoAotr2L4dfh9S5iGohygKN7KQDyRUAa8VPwtQY consumed 156 of 434185 compute units",
+          "Program 5hSiDWoAotr2L4dfh9S5iGohygKN7KQDyRUAa8VPwtQY failed: custom program error: 0x7101",
+          "Program FK9mYZwMYnS9zmwD2ATMgbgcBrwmCQH5muU7gRNfLps5 consumed 2025 of 436054 compute units",
+          "Program FK9mYZwMYnS9zmwD2ATMgbgcBrwmCQH5muU7gRNfLps5 failed: custom program error: 0x7101"
+        ]
+      },
+      "xmssSpend": {
+        "signature": "bjBraWsKgHiz7o91KZtEbxJJg6z3ejiuqnxNopCHtWuEUgkkxDeNiQc1nTaqr5pybqqHHNvf7iZBMBttygKHN3d",
+        "slot": 375,
+        "bytes": 1469,
+        "wireSha256": "01674d59e35c2d9d82f309b050221bb08eaf5ce0108edf8a12444c535dce2112",
+        "computeUnits": 39833,
+        "error": null,
+        "logs": [
+          "Program FK9mYZwMYnS9zmwD2ATMgbgcBrwmCQH5muU7gRNfLps5 invoke [1]",
+          "Program FK9mYZwMYnS9zmwD2ATMgbgcBrwmCQH5muU7gRNfLps5 consumed 37546 of 600000 compute units",
+          "Program FK9mYZwMYnS9zmwD2ATMgbgcBrwmCQH5muU7gRNfLps5 success",
+          "Program FK9mYZwMYnS9zmwD2ATMgbgcBrwmCQH5muU7gRNfLps5 invoke [1]",
+          "Program 5hSiDWoAotr2L4dfh9S5iGohygKN7KQDyRUAa8VPwtQY invoke [2]",
+          "Program 5hSiDWoAotr2L4dfh9S5iGohygKN7KQDyRUAa8VPwtQY consumed 386 of 560589 compute units",
+          "Program 5hSiDWoAotr2L4dfh9S5iGohygKN7KQDyRUAa8VPwtQY success",
+          "Program FK9mYZwMYnS9zmwD2ATMgbgcBrwmCQH5muU7gRNfLps5 consumed 2287 of 562454 compute units",
+          "Program FK9mYZwMYnS9zmwD2ATMgbgcBrwmCQH5muU7gRNfLps5 success"
+        ]
+      }
+    },
+    "recipientBalance": 1700000
+  }
+}

@@ -2,6 +2,8 @@
 
 An SBF proof of concept for retiring a signing scheme without moving a funded SOL vault. A vault starts with Falcon-512 for spending and a separate, pre-enrolled hash-based XMSS key for recovery. A valid XMSS recovery signature permanently switches this vault to XMSS and increments its authorization epoch. The vault PDA, program owner, balance and spend nonce survive the cutover.
 
+A second implementation uses Vector for signature verification and CPI signing. Its recovery policy lives in the same funded vault throughout the cutover. See the [Vector localnet comparison and reproduction steps](evidence/vector-localnet.md).
+
 ## Solana Devnet results
 
 [Vault account](https://explorer.solana.com/address/5dRiUymgZyS5xJ8ik39VYgQgGnx2fWZKDe5XJqYXndF7?cluster=devnet) · [Program deployment](https://explorer.solana.com/tx/bZz7tCs7SpaVxGbz8nsXWRgXNeRZS6SpHMzGuEYHsEv83Ps4Qxr35g9v4gt4tgqB6nt4eYNSS18XL5woSkWTUZ4?cluster=devnet) · [Machine-readable results](evidence/devnet.json)

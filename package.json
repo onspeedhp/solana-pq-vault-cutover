@@ -6,7 +6,8 @@
   "engines": { "node": ">=24" },
   "scripts": {
     "demo": "node scripts/run.mjs",
-    "check:evidence": "node scripts/check-evidence.mjs"
+    "check:evidence": "node scripts/check-evidence.mjs",
+    "demo:vector": "node scripts/run-vector.mjs"
   },
   "dependencies": {
     "@solana/kit": "6.9.0"

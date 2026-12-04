@@ -299,6 +299,14 @@ dependencies = [
 ]
 
 [[package]]
+name = "pq-vector-vault"
+version = "0.1.0"
+dependencies = [
+ "pinocchio",
+ "pinocchio-system",
+]
+
+[[package]]
 name = "pqcrypto-falcon"
 version = "0.4.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"

@@ -21,10 +21,19 @@ fn main() -> Result<()> {
         [command, dir, digest] if command == "falcon" => {
             print_signature(sign_falcon(Path::new(dir), &decode_digest(digest)?)?)
         }
+        [command, dir, digest] if command == "vector-falcon" => {
+            let mut message = [0u8; 39];
+            message[..7].copy_from_slice(b"vector:");
+            message[7..].copy_from_slice(&decode_digest(digest)?);
+            print_signature(sign_falcon(Path::new(dir), &message)?)
+        }
         [command, dir, digest] if command == "xmss" => {
             print_signature(sign_xmss(Path::new(dir), &decode_digest(digest)?)?)
         }
-        _ => Err("usage: pq-vault-demo-signer init DIR | (falcon|xmss) DIR DIGEST_HEX".into()),
+        _ => Err(
+            "usage: pq-vault-demo-signer init DIR | (falcon|vector-falcon|xmss) DIR DIGEST_HEX"
+                .into(),
+        ),
     }
 }
 
@@ -51,7 +60,7 @@ fn initialize(dir: &Path) -> Result<()> {
     Ok(())
 }
 
-fn sign_falcon(dir: &Path, digest: &[u8; 32]) -> Result<Vec<u8>> {
+fn sign_falcon(dir: &Path, message: &[u8]) -> Result<Vec<u8>> {
     let secret_bytes = fs::read(dir.join("falcon-secret.key"))?;
     let secret = falcon512::SecretKey::from_bytes(&secret_bytes)?;
     let public_bytes = fs::read(dir.join("falcon.pub"))?;
@@ -59,13 +68,13 @@ fn sign_falcon(dir: &Path, digest: &[u8; 32]) -> Result<Vec<u8>> {
         .map_err(|error| format!("Falcon public key: {error:?}"))?;
     // The on-chain verifier takes the compressed encoding zero-padded to 666 bytes.
     for _ in 0..128 {
-        let signature = falcon512::detached_sign(digest, &secret);
+        let signature = falcon512::detached_sign(message, &secret);
         if signature.as_bytes().len() > FALCON_512_SIGNATURE_LEN {
             continue;
         }
         let mut padded = [0u8; FALCON_512_SIGNATURE_LEN];
         padded[..signature.as_bytes().len()].copy_from_slice(signature.as_bytes());
-        if Falcon512Signature::from_ref(&padded).verify(digest, public) {
+        if Falcon512Signature::from_ref(&padded).verify(message, public) {
             return Ok(padded.to_vec());
         }
     }
