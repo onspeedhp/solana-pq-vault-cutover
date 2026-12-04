@@ -1,0 +1,14 @@
+{
+  "name": "solana-pq-vault-cutover",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "demo": "node scripts/run.mjs",
+    "check:evidence": "node scripts/check-evidence.mjs"
+  },
+  "dependencies": {
+    "@solana/kit": "6.9.0"
+  }
+}
