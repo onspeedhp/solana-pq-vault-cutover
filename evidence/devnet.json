@@ -1,0 +1,134 @@
+{
+  "network": "devnet",
+  "program": "GJYpUt1q4Q6VUUeVh23AXj3ycEQXwnxFME1w1ueyp61G",
+  "vault": "5dRiUymgZyS5xJ8ik39VYgQgGnx2fWZKDe5XJqYXndF7",
+  "recipient": "RW6c3J5yWMEEnLikxcAnFmxSgkwxzosrMX3Mu637GSY",
+  "transactionVersion": 1,
+  "schemes": {
+    "before": "Falcon-512",
+    "after": "Blueshift DKKW25 XMSS (height 8)"
+  },
+  "signatureBytes": {
+    "falcon": 666,
+    "xmss": 1037
+  },
+  "queuedBeforeCutover": {
+    "signature": "hrubMv4j9rP9ZnTRAAF6LF7vpbXhAfPQMkksNmBuCF9tPqxVH8biwTrjMr9wjLEySLHXRbS1xWMttm9EhC5cHMc",
+    "wireSha256": "3b1f510bed92a4878406b9a2511be5979ef32b520ef9327087a7896bd37c6618",
+    "valid": true,
+    "simulationSlot": 529304373,
+    "simulatedComputeUnits": 392423
+  },
+  "snapshots": {
+    "initial": {
+      "address": "5dRiUymgZyS5xJ8ik39VYgQgGnx2fWZKDe5XJqYXndF7",
+      "owner": "GJYpUt1q4Q6VUUeVh23AXj3ycEQXwnxFME1w1ueyp61G",
+      "lamports": 7799025,
+      "scheme": 1,
+      "epoch": 0,
+      "nonce": 0,
+      "nextLeaf": 0
+    },
+    "beforeCutover": {
+      "address": "5dRiUymgZyS5xJ8ik39VYgQgGnx2fWZKDe5XJqYXndF7",
+      "owner": "GJYpUt1q4Q6VUUeVh23AXj3ycEQXwnxFME1w1ueyp61G",
+      "lamports": 6799025,
+      "scheme": 1,
+      "epoch": 0,
+      "nonce": 1,
+      "nextLeaf": 0
+    },
+    "afterCutover": {
+      "address": "5dRiUymgZyS5xJ8ik39VYgQgGnx2fWZKDe5XJqYXndF7",
+      "owner": "GJYpUt1q4Q6VUUeVh23AXj3ycEQXwnxFME1w1ueyp61G",
+      "lamports": 6799025,
+      "scheme": 2,
+      "epoch": 1,
+      "nonce": 1,
+      "nextLeaf": 1
+    },
+    "afterRejections": {
+      "address": "5dRiUymgZyS5xJ8ik39VYgQgGnx2fWZKDe5XJqYXndF7",
+      "owner": "GJYpUt1q4Q6VUUeVh23AXj3ycEQXwnxFME1w1ueyp61G",
+      "lamports": 6799025,
+      "scheme": 2,
+      "epoch": 1,
+      "nonce": 1,
+      "nextLeaf": 1
+    },
+    "final": {
+      "address": "5dRiUymgZyS5xJ8ik39VYgQgGnx2fWZKDe5XJqYXndF7",
+      "owner": "GJYpUt1q4Q6VUUeVh23AXj3ycEQXwnxFME1w1ueyp61G",
+      "lamports": 6099025,
+      "scheme": 2,
+      "epoch": 1,
+      "nonce": 2,
+      "nextLeaf": 2
+    }
+  },
+  "receipts": {
+    "initialize": {
+      "signature": "55ipQz44Bizsy9o2nkyuMRzHuFyMFRozuhn9ov2mgQWazxJ5errACXNtCqMUh4ePFxfSdMsWhahQtxS2TpsEiJBb",
+      "slot": 529304350,
+      "bytes": 1204,
+      "wireSha256": "29a8413305dee850ba5b3fe6bd7253084d7dbcba46d5aebc9265d6246bb7db99",
+      "computeUnits": 93398,
+      "error": null
+    },
+    "falconSpend": {
+      "signature": "4nhYxNV6RLwBbdeJZ5KfVwUcC1vtTGFhVUFq2FFkPcwXU875cD1BwMENd7cHAHpgyf1Ki4g1rAoCkhAQ8PueE7iG",
+      "slot": 529304363,
+      "bytes": 936,
+      "wireSha256": "805f12f06e38357e42183d639efca3e1caecc05fff46b99b5f4f6b7a7523f3c1",
+      "computeUnits": 392629,
+      "error": null
+    },
+    "cutover": {
+      "signature": "4jDjaxUMGBzGKMTkexHUZXfSfffdoevTSdgDVAsctTzRV9Z8FdZvFLDba3Jj3GbtRkUuxpQEQ2wMXono97sTGnga",
+      "slot": 529304381,
+      "bytes": 1257,
+      "wireSha256": "822e22416bb7d89a0d8af76b64b39589230bc67bf86c3cfedd16537bc048db0a",
+      "computeUnits": 36968,
+      "error": null
+    },
+    "oldQueuedRejected": {
+      "signature": "hrubMv4j9rP9ZnTRAAF6LF7vpbXhAfPQMkksNmBuCF9tPqxVH8biwTrjMr9wjLEySLHXRbS1xWMttm9EhC5cHMc",
+      "slot": 529304392,
+      "bytes": 936,
+      "wireSha256": "3b1f510bed92a4878406b9a2511be5979ef32b520ef9327087a7896bd37c6618",
+      "computeUnits": 138,
+      "error": {
+        "InstructionError": [
+          0,
+          {
+            "Custom": 28928
+          }
+        ]
+      }
+    },
+    "retiredSignerRejected": {
+      "signature": "5dKaqn3uvMYLV8FGKJKZ8FjGFfipLU6qxQ4C4EL9zsRWrSvh16uApdMJSXA3QPWPxT1g3MX6Nekgi6vJM6SrEHft",
+      "slot": 529304404,
+      "bytes": 936,
+      "wireSha256": "78924f840ea68aaf7208971cb2308cabf871eeafacfce4d812b3132ed87180fc",
+      "computeUnits": 144,
+      "error": {
+        "InstructionError": [
+          0,
+          {
+            "Custom": 28929
+          }
+        ]
+      }
+    },
+    "xmssSpend": {
+      "signature": "4axPr8sbYPraC6TmSBwK9Ydrk797RqU58RxVZVRHeLcZNuqcjpXmQeeUV55CsfrDikTyNSWQshF9cnQQWHTMCF6q",
+      "slot": 529304417,
+      "bytes": 1307,
+      "wireSha256": "ce43747c38c3016ced1f4a5a1bda63e2b8161c647b07b74adadbee0a4f5879c8",
+      "computeUnits": 37294,
+      "error": null
+    }
+  },
+  "recipientBalance": 1700000
+}

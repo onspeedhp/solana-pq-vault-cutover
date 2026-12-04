@@ -2,6 +2,28 @@
 
 An SBF proof of concept for retiring a signing scheme without moving a funded SOL vault. A vault starts with Falcon-512 for spending and a separate, pre-enrolled hash-based XMSS key for recovery. A valid XMSS recovery signature permanently switches this vault to XMSS and increments its authorization epoch. The vault PDA, program owner, balance and spend nonce survive the cutover.
 
+## Solana Devnet results
+
+[Vault account](https://explorer.solana.com/address/5dRiUymgZyS5xJ8ik39VYgQgGnx2fWZKDe5XJqYXndF7?cluster=devnet) · [Program deployment](https://explorer.solana.com/tx/bZz7tCs7SpaVxGbz8nsXWRgXNeRZS6SpHMzGuEYHsEv83Ps4Qxr35g9v4gt4tgqB6nt4eYNSS18XL5woSkWTUZ4?cluster=devnet) · [Machine-readable results](evidence/devnet.json)
+
+| Transaction | Result | CU | Wire bytes |
+|---|---|---:|---:|
+| [Initialize](https://explorer.solana.com/tx/55ipQz44Bizsy9o2nkyuMRzHuFyMFRozuhn9ov2mgQWazxJ5errACXNtCqMUh4ePFxfSdMsWhahQtxS2TpsEiJBb?cluster=devnet) | Confirmed | 93,398 | 1,204 |
+| [Falcon spend](https://explorer.solana.com/tx/4nhYxNV6RLwBbdeJZ5KfVwUcC1vtTGFhVUFq2FFkPcwXU875cD1BwMENd7cHAHpgyf1Ki4g1rAoCkhAQ8PueE7iG?cluster=devnet) | Confirmed | 392,629 | 936 |
+| [Cutover](https://explorer.solana.com/tx/4jDjaxUMGBzGKMTkexHUZXfSfffdoevTSdgDVAsctTzRV9Z8FdZvFLDba3Jj3GbtRkUuxpQEQ2wMXono97sTGnga?cluster=devnet) | Confirmed | 36,968 | 1,257 |
+| [Pre-signed Falcon spend](https://explorer.solana.com/tx/hrubMv4j9rP9ZnTRAAF6LF7vpbXhAfPQMkksNmBuCF9tPqxVH8biwTrjMr9wjLEySLHXRbS1xWMttm9EhC5cHMc?cluster=devnet) | Rejected with `StaleEpoch` | 138 | 936 |
+| [Fresh spend signed by retired Falcon key](https://explorer.solana.com/tx/5dKaqn3uvMYLV8FGKJKZ8FjGFfipLU6qxQ4C4EL9zsRWrSvh16uApdMJSXA3QPWPxT1g3MX6Nekgi6vJM6SrEHft?cluster=devnet) | Rejected with `InactiveScheme` | 144 | 936 |
+| [XMSS spend](https://explorer.solana.com/tx/4axPr8sbYPraC6TmSBwK9Ydrk797RqU58RxVZVRHeLcZNuqcjpXmQeeUV55CsfrDikTyNSWQshF9cnQQWHTMCF6q?cluster=devnet) | Confirmed | 37,294 | 1,307 |
+
+Both spends use the same funded PDA. Cutover and the rejected transactions leave its lamports unchanged. The measurements are one run of this implementation with Solana v1 transactions.
+
+```sh
+npm ci --ignore-scripts
+npm run check:evidence -- https://api.devnet.solana.com evidence/devnet.json
+```
+
+![Solana Devnet Falcon-512 to XMSS cutover](evidence/devnet-card.png)
+
 ## What the runner verifies
 
 1. Initialize and fund a vault, then execute a real Falcon-authorized SOL transfer.
@@ -32,6 +54,8 @@ cargo build-sbf --manifest-path program/Cargo.toml --arch v3 \
 ```
 
 For localnet, start a test validator with `solana-test-validator --rpc-port 18899 --bind-address 127.0.0.1` in a separate terminal and run `solana --url http://127.0.0.1:18899 --keypair "$DEMO_DIR/payer.json" airdrop 10`. For devnet, fund the test payer with devnet SOL and set `RPC_URL` to `https://api.devnet.solana.com`.
+
+The public devnet RPC can throttle program writes. If it does, resume with the same buffer and replace `--use-rpc` with `--use-tpu-client`.
 
 ```sh
 RPC_URL=http://127.0.0.1:18899

@@ -50,6 +50,7 @@ const [vault] = await getProgramDerivedAddress({
   seeds: ['pq-vault', encoder.encode(payer.address), instance],
 });
 const keyDirectory = await mkdtemp(join(tmpdir(), 'pq-vault-demo-'));
+let lastConfirmedSlot = 0;
 
 try {
   const result = await run();
@@ -190,6 +191,7 @@ async function send(packet, expectedError) {
   assert.deepEqual(result.meta.err, error, `unexpected execution result for ${signature}`);
   assert.equal(result.version, 1);
   assert.ok(Number.isInteger(result.meta.computeUnitsConsumed));
+  lastConfirmedSlot = Math.max(lastConfirmedSlot, result.slot);
   return {
     signature, slot: result.slot, bytes: bytes.length, wireSha256: packet.sha256,
     computeUnits: result.meta.computeUnitsConsumed, error: result.meta.err,
@@ -208,7 +210,9 @@ async function waitForReceipt(signature) {
 }
 
 async function readVault() {
-  const { value } = await rpc('getAccountInfo', [vault, { encoding: 'base64', commitment: 'confirmed' }]);
+  const { value } = await rpc('getAccountInfo', [vault, {
+    encoding: 'base64', commitment: 'confirmed', minContextSlot: lastConfirmedSlot,
+  }]);
   assert.ok(value, 'missing vault');
   assert.equal(value.owner, program);
   const bytes = Buffer.from(value.data[0], 'base64');
